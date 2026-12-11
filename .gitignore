@@ -1,9 +1,20 @@
-# Build & dependency artifacts
+# Java build files
 target/
+
+# Node dependencies and builds
 node_modules/
 dist/
 
-# Environment & OS files
+# Environment files
 .env
+.env.*
+!.env.example
+
+# Private keys
+*.pem
+*.key
+
+# IDE and operating system files
+.idea/
 .DS_Store
 Thumbs.db
